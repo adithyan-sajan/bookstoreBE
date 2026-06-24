@@ -97,7 +97,7 @@ exports.buyBook = async (req, res) => {
             mode: 'payment',
             payment_method_types: ['card', 'upi'],
             line_items,
-            success_url: 'http://localhost:5173/paymentSuccess',
+            success_url: 'https://bookstore-fe-beige.vercel.app/paymentSuccess',
             cancel_url: 'http://localhost:5173/paymentFailure',
         })
 
